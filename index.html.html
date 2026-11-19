@@ -1,170 +1,114 @@
-<!DOCTYPE html>
-<html lang="en" class="h-full">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Lewis £750 Exclusive Reward</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        jl: {
-                            navy: '#0A192F',      /* Deep premium midnight navy */
-                            dark: '#020C1B',      /* Darker contrast */
-                            accent: '#C5A880',    /* Refined champagne gold */
-                            cream: '#F8F9FA',     /* Clean soft background */
-                            cardbg: '#FFFFFF',
-                            border: '#E2E8F0'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0A192F;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#65a915">
+  <title>Sam's Club Offer — View Details</title>
+  <style>
+    :root { --green:#0877c9; --deep:#005da8; --ink:#172018; --muted:#788477; --line:#e8eee2; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; padding:22px 12px; background:#f2f3f1;
+      color:var(--ink); font-family:Arial,Helvetica,sans-serif;
+    }
+    .page {
+      width:min(100%, 430px); margin:0 auto; background:#fff;
+      border-radius:18px; overflow:hidden; box-shadow:0 8px 28px #17201818;
+    }
+    .hero {
+      padding:26px 22px 24px; text-align:center; color:#fff;
+      background:linear-gradient(115deg,#1688d4,#0067b1);
+    }
+    .pill {
+      display:inline-block; padding:5px 12px; border-radius:20px;
+      background:#ffffff30; font-size:11px; font-weight:700; letter-spacing:.2px;
+    }
+    h1 { margin:17px 0 8px; font-size:25px; line-height:1.12; }
+    .hero p { margin:0; font-size:14px; line-height:1.45; }
+    .content { padding:20px 17px 18px; }
+    .offer {
+      display:flex; align-items:center; gap:13px; padding:14px;
+      border:1px solid #b9dcf5; border-radius:13px; background:#f2f8fd;
+    }
+    .gift { font-size:32px; }
+    .eyebrow { color:var(--muted); font-size:10px; font-weight:700; letter-spacing:.7px; }
+    .offer strong { display:block; margin:2px 0; font-size:19px; }
+    .offer small { color:var(--muted); font-size:11px; line-height:1.35; }
+    .section-label { margin:20px 0 9px; color:#929b91; font-size:10px; font-weight:700; letter-spacing:.7px; }
+    .step {
+      display:flex; align-items:center; gap:10px; margin:8px 0; padding:11px;
+      border:1px solid #ecefec; border-radius:11px; background:#fafbfa;
+      font-size:12px; line-height:1.35;
+    }
+    .num {
+      flex:0 0 24px; height:24px; display:grid; place-items:center;
+      color:#fff; background:var(--green); border-radius:7px; font-weight:700;
+    }
+    .features {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+      margin:17px 0 14px; padding:14px 0 2px; border-top:1px solid var(--line);
+      text-align:center;
+    }
+    .feature-icon { font-size:20px; }
+    .features small { display:block; margin-top:4px; color:var(--muted); font-size:10px; line-height:1.25; }
+    .cta {
+      display:block; width:100%; padding:16px 12px; border-radius:12px;
+      color:#fff; background:linear-gradient(110deg,#1688d4,#0067b1);
+      box-shadow:0 5px 13px #0877c933; text-align:center; text-decoration:none;
+      font-size:14px; font-weight:700;
+    }
+    .note { margin:11px 0 0; color:#176da8; text-align:center; font-size:11px; line-height:1.45; }
+    .disclosure {
+      margin-top:17px; padding:12px; border:1px solid #e5e9e2;
+      border-radius:10px; color:#697268; font-size:10px; line-height:1.5;
+      background:#fbfcfa;
+    }
+    footer { padding:0 17px 18px; color:#879084; font-size:10px; line-height:1.5; text-align:center; }
+    a:focus-visible { outline:3px solid #1e5ca8; outline-offset:3px; }
+  </style>
 </head>
-<body class="min-h-full flex items-center justify-center p-0 sm:p-6 text-slate-800">
+<body>
+  <main class="page">
+    <header class="hero">
+      <span class="pill">USA OFFER</span>
+      <h1>Explore a Sam's Club<br>Related Offer</h1>
+      <p>Review the offer details and check eligibility with the promotion provider.</p>
+    </header>
 
-    <div class="w-full max-w-md bg-white sm:rounded-3xl shadow-2xl overflow-hidden border border-slate-200/60 flex flex-col min-h-screen sm:min-h-0 relative">
-
-        <!-- Top Accent Gold Line -->
-        <div class="h-1.5 w-full bg-gradient-to-r from-amber-200 via-amber-400 to-amber-600"></div>
-
-        <!-- Header Hero Section -->
-        <div class="bg-jl-navy text-white px-6 pt-7 pb-9 text-center relative overflow-hidden">
-            <!-- Background Glow FX -->
-            <div class="absolute -top-16 -right-16 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="absolute -bottom-16 -left-16 w-48 h-48 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-            <!-- Verified Badge -->
-            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 border border-white/15 shadow-sm">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                <span class="text-amber-200">Verified UK Offer</span>
-            </div>
-
-            <!-- Main Heading -->
-            <h1 class="text-2xl sm:text-2xl font-extrabold tracking-tight leading-snug mb-2.5">
-                You've been selected for a John Lewis reward 🛍️
-            </h1>
-
-            <!-- Subheading -->
-            <p class="text-slate-300 text-sm font-normal mb-5 max-w-xs mx-auto">
-                Complete a short survey and claim your premium voucher
-            </p>
-
-            <!-- Large Highlight Badge -->
-            <div class="inline-block bg-gradient-to-b from-white to-slate-50 text-jl-navy font-black text-4xl sm:text-5xl px-8 py-3 rounded-2xl shadow-xl border border-amber-400/30 transform hover:scale-105 transition-transform duration-300">
-                £750
-            </div>
+    <section class="content">
+      <div class="offer">
+        <div class="gift" aria-hidden="true">🎁</div>
+        <div>
+          <div class="eyebrow">YOUR REWARD</div>
+          <strong>$500 Voucher</strong>
+          <small>Sam's Club offer</small>
         </div>
+      </div>
 
-        <!-- Content Area -->
-        <div class="p-5 sm:p-6 bg-slate-50/70 flex-1 flex flex-col justify-between">
-            <div>
-                <!-- Reward Card Box -->
-                <div class="bg-white border border-slate-200/80 rounded-2xl p-4 mb-5 shadow-sm flex items-center gap-4 transition-all hover:shadow-md">
-                    <div class="w-12 h-12 rounded-xl bg-amber-50 flex items-center justify-center shrink-0 border border-amber-200/60 text-2xl shadow-xs">
-                        🎁
-                    </div>
-                    <div class="flex-1">
-                        <div class="text-[11px] uppercase tracking-wider text-slate-400 font-bold mb-0.5">Your Reward</div>
-                        <div class="text-lg font-extrabold text-slate-900 tracking-tight">£750 Gift Voucher</div>
-                        <div class="text-xs text-slate-500 font-medium">John Lewis & Partners — UK only</div>
-                    </div>
-                </div>
+      <div class="section-label">HOW IT WORKS</div>
+      <div class="step"><span class="num">1</span><span><b>Click the button</b> to visit the offer provider.</span></div>
+      <div class="step"><span class="num">2</span><span>Review the offer terms, eligibility and any required steps.</span></div>
+      <div class="step"><span class="num">3</span><span>Decide whether you want to continue with the provider.</span></div>
 
-                <!-- How It Works Section -->
-                <div class="mb-5">
-                    <h2 class="text-xs font-extrabold text-slate-400 uppercase tracking-widest mb-3 px-1">How It Works</h2>
-                    
-                    <div class="space-y-2.5">
-                        <!-- Step 1 -->
-                        <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 shadow-2xs flex items-center gap-3.5 hover:border-amber-300 transition-colors">
-                            <div class="w-7 h-7 rounded-lg bg-jl-navy text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-sm">
-                                1
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-700 font-medium">
-                                <strong class="text-slate-900 font-semibold">Click the button</strong> below to access your offer
-                            </p>
-                        </div>
+      <div class="features">
+        <div><div class="feature-icon">⚡</div><b>Quick</b><small>Claim</small></div>
+        <div><div class="feature-icon">🇺🇸</div><b>USA</b><small>Only</small></div>
+        <div><div class="feature-icon">🛡️</div><b>Partner</b><small>Offer</small></div>
+        <div><div class="feature-icon">💵</div><b>$500</b><small>Value</small></div>
+      </div>
 
-                        <!-- Step 2 -->
-                        <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 shadow-2xs flex items-center gap-3.5 hover:border-amber-300 transition-colors">
-                            <div class="w-7 h-7 rounded-lg bg-jl-navy text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-sm">
-                                2
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-700 font-medium">
-                                <strong class="text-slate-900 font-semibold">Complete</strong> a short 2-minute survey
-                            </p>
-                        </div>
-
-                        <!-- Step 3 -->
-                        <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 shadow-2xs flex items-center gap-3.5 hover:border-amber-300 transition-colors">
-                            <div class="w-7 h-7 rounded-lg bg-jl-navy text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-sm">
-                                3
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-700 font-medium">
-                                <strong class="text-slate-900 font-semibold">Receive</strong> your £750 voucher by email
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Trust Badges Row -->
-                <div class="grid grid-cols-3 gap-2.5 mb-5 text-center">
-                    <div class="bg-white p-2.5 rounded-xl border border-slate-200/70 shadow-2xs flex flex-col items-center justify-center">
-                        <span class="text-amber-500 text-base mb-1">⚡</span>
-                        <span class="text-[11px] font-semibold text-slate-700 leading-tight">Quick Claim</span>
-                    </div>
-                    <div class="bg-white p-2.5 rounded-xl border border-slate-200/70 shadow-2xs flex flex-col items-center justify-center">
-                        <span class="text-blue-600 text-base mb-1">🛡️</span>
-                        <span class="text-[11px] font-semibold text-slate-700 leading-tight">Trusted Partner</span>
-                    </div>
-                    <div class="bg-white p-2.5 rounded-xl border border-slate-200/70 shadow-2xs flex flex-col items-center justify-center">
-                        <span class="text-emerald-600 text-base mb-1">💳</span>
-                        <span class="text-[11px] font-semibold text-slate-700 leading-tight">£750 Value</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="mt-auto pt-1">
-                <a href="https://linkthem.net/aff_c?offer_id=4148&aff_id=154633" target="_blank" rel="noopener noreferrer" class="w-full bg-gradient-to-r from-jl-navy via-slate-900 to-jl-navy hover:from-slate-900 hover:to-slate-800 text-white font-bold py-4 px-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 flex items-center justify-center gap-2 group text-base mb-3 border border-amber-400/30">
-                    <span>Claim My £750 John Lewis Voucher</span>
-                    <span class="transform group-hover:translate-x-1.5 transition-transform duration-300 text-amber-300">→</span>
-                </a>
-
-                <!-- Urgency Notice -->
-                <div class="text-center mb-3.5 flex items-center justify-center gap-1.5 text-xs font-semibold text-amber-700 bg-amber-50 py-1.5 px-3 rounded-full border border-amber-200/50">
-                    <span class="animate-pulse">⏳</span>
-                    <span>Only 8 spots remaining today</span>
-                </div>
-
-                <!-- Social Proof Banner -->
-                <div class="bg-white border border-slate-200/80 rounded-2xl p-3 shadow-2xs flex items-center justify-center gap-2 text-xs text-slate-600 font-medium text-center">
-                    <span class="flex -space-x-1.5 overflow-hidden">
-                        <span class="inline-block w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold leading-5 text-center">😊</span>
-                        <span class="inline-block w-5 h-5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold leading-5 text-center">🎉</span>
-                        <span class="inline-block w-5 h-5 rounded-full bg-blue-100 text-blue-800 text-[10px] font-bold leading-5 text-center">⭐</span>
-                    </span>
-                    <span><strong class="text-slate-900 font-bold">2,800+ people</strong> in the UK claimed this week</span>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
+      <a class="cta" href="https://giftclick.org/?offer_id=4252&amp;aff_id=154633"
+         target="_blank" rel="noopener noreferrer sponsored">
+        View Offer Details →
+      </a>
+      <p class="note">⏳ Check current offer availability</p>
+      <div class="disclosure" style="text-align:center">
+        😊 &nbsp; 😄 &nbsp; 🙂
+        <br><b>Explore the offer and check eligibility</b>
+      </div>
+    </section>
+    <footer>Sam's Club is a trademark of its respective owner. All rights belong to their owners.</footer>
+  </main>
 </body>
 </html>
